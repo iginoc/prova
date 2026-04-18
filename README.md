@@ -2,7 +2,8 @@
 
 Un'applicazione per visualizzare i messaggi da un topic MQTT su un piccolo schermo SPI (es. 3.5") collegato a un Raspberry Pi. Il rendering avviene direttamente sul framebuffer della console, senza la necessità di un ambiente desktop.
 
-![Schermata del progetto in azione](immagine.jpg)
+![Schermata Home](img1.jpg)
+![Schermata Player](img2.jpg)
 
 ## 📜 Descrizione
 
